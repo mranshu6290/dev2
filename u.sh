@@ -3,6 +3,6 @@
 echo "***MAGIC START****"
 git add .
 git commit -m "Update"
-git push origin 0510
+git push origin 0212
 echo "***MAGIC END
 ****"
