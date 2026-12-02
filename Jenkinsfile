@@ -2,22 +2,22 @@ pipeline {
     agent any
 
     stages {
-        stage('Alive') {
+        stage('SO') {
             steps {
                 echo 'I am alive'
             }
         }
-        stage('Alive1') {
+        stage('Long') {
             steps {
                 echo 'I am alive'
             }
         }
-        stage('Alive2') {
+        stage('Jesus') {
             steps {
                 echo 'I am alive'
             }
         }
-        stage('Alive3') {
+        stage('Christ') {
             steps {
                 echo 'I am alive'
             }
