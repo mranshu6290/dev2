@@ -2,32 +2,32 @@ pipeline {
     agent any
 
     stages {
-        stage('Alive') {
+        stage('Zinda') {
             steps {
                 echo 'I am alive'
             }
         }
-        stage('Alive1') {
+        stage('Haito') {
             steps {
                 echo 'I am alive'
             }
         }
-        stage('Alive2') {
+        stage('playa') {
             steps {
                 echo 'I am alive'
             }
         }
-        stage('Alive3') {
+        stage('pura') {
             steps {
                 echo 'I am alive'
             }
         }
-        stage('Alive4') {
+        stage('bhar') {
             steps {
                 echo 'I am alive'
             }
         }
-        stage('Alive5') {
+        stage('le') {
             steps {
                 echo 'I am alive'
             }
