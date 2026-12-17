@@ -9,9 +9,9 @@ svc="net"
         stage('Build') {
             steps {
                 sh ''' podman build . -t mranshu6290/$name:$BUILD_NUMBER
-                
+
                 '''
-                
+
             }
 
              stage('Start') {
@@ -20,8 +20,8 @@ svc="net"
                 --replicas=3
                 kubectl expose deployment $name --type=NodePort --port=80 --name=$svc
                 '''
-                
-            }
+
+            }}
         }
     }
 }
