@@ -6,6 +6,15 @@ pipeline {
     }
 
     stages {
+
+ stage('cleanup') {
+            steps {
+                sh '''
+                kubectl delete svc $svc || true; \
+                kubectl delete deployment $name || true '''
+            }
+        }
+
         stage('Build') {
             steps {
                 sh ''' podman build . -t docker.io/mranshu6290/$name:$BUILD_NUMBER
