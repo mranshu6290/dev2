@@ -11,7 +11,7 @@ pipeline {
                 sh ''' podman build . -t mranshu6290/$name:$BUILD_NUMBER
 
                 '''
-            }
+            }}
 
             stage('Start') {
             steps {
@@ -21,6 +21,5 @@ pipeline {
                 '''
             }
             }
-        }
     }
 }
